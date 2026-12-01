@@ -32,7 +32,7 @@ hedwig-view = { path = "crates/hedwig-view", version = "0.2.0-alpha.1" }
 hedwig-shell = { path = "crates/hedwig-shell", version = "0.2.0-alpha.1" }
 serde_json = "1.0.151"
 windows-reactor = "0.100.0"
-windows-reactor-setup = "0.100.0"
+windows-reactor-setup = "0.101.0"
 windows-sys = "0.61"
 zeroize = "1.9"
 
