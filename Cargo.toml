@@ -33,7 +33,7 @@ hedwig-shell = { path = "crates/hedwig-shell", version = "0.2.0-alpha.1" }
 serde_json = "1.0.151"
 windows-reactor = "0.100.0"
 windows-reactor-setup = "0.100.0"
-windows-sys = "0.61"
+windows-sys = "0.101"
 zeroize = "1.9"
 
 [workspace.lints.rust]
